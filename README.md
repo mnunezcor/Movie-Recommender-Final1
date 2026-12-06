@@ -44,8 +44,8 @@ Movies already displayed in the current recommendation session are temporarily e
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_REPOSITORY_NAME>
+git clone <https://github.com/mnunezcor/Movie-Recommender-Final1>
+cd <Movie-Recommender-Final1>
 ```
 
 ### 2. Create and activate a virtual environment
